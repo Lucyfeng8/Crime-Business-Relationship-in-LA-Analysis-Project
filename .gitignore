@@ -1,0 +1,40 @@
+# macOS system files
+.DS_Store
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# R history / environment
+.Rhistory
+.RData
+.Rproj.user/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Zip / data files (usually too large for GitHub)
+*.zip
+
+# Large data files (optional - uncomment if needed)
+*.csv
+*.pdf
+
+# Logs
+*.log
+
+# VSCode settings (optional)
+.vscode/
+
+# PyCharm / IntelliJ
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
